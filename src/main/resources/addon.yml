@@ -1,0 +1,5 @@
+name: BcasesTNT
+main: dev.kazi.bcasestnt.Bootstrap
+version: '${project.version}'
+description: бабах пацани
+author: KaziDev
